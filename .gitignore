@@ -1,0 +1,19 @@
+# Archivos generados por Quartus
+db/
+incremental_db/
+output_files/
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.pin
+*.qws
+*.sof
+*.pof
+*.cdf
+*.bak
+# Archivos generados por ModelSim
+work/
+transcript
+*.wlf
