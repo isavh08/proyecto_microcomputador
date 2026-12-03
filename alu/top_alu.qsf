@@ -77,7 +77,9 @@ set_location_assignment PIN_AA15 -to DIP[2]
 set_location_assignment PIN_AB15 -to DIP[3]
 set_location_assignment PIN_AA14 -to DIP[4]
 set_location_assignment PIN_AB14 -to DIP[5]
-set_location_assignment PIN_AB13 -to DIP[6]
+# DIP 7 cableado al pin fisico 13 del header GPIO0 = GPIO0_D[8] (verificado con diagnostico_gpio).
+# El pin fisico 9 (GPIO0_D[6], PIN_AB13) ya no se usa.
+set_location_assignment PIN_AB10 -to DIP[6]
 set_location_assignment PIN_AA13 -to DIP[7]
 # Pull-up interno del FPGA: permite NO usar resistencias externas a 5 V
 set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to DIP
